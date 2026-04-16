@@ -1,0 +1,1 @@
+triton-windows==3.5.1.post22
